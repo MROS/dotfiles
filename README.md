@@ -5,7 +5,7 @@
 sudo apt install zsh
 sudo chsh -s $(which zsh) $(whoami)
 
-# 安裝 neovim （也可以用 vim 就好）
+# 安裝 neovim （0.12 以上版本）
 sudo apt install neovim
 # 可移除原系統中的 vim
 # sudo apt remove vim
@@ -24,5 +24,8 @@ cd .dotfiles
 
 後續佈置
 
-- 進到 nvim 中執行 `:PlugInstall`
-- 若要啓用 coc.vim ，需安裝 node.js
+## vim
+- 進到 vim 中執行 `:PlugInstall`
+    - 若要啓用 coc.vim ，需安裝 node.js
+## neovim
+- neovim 首次啟動會自動安裝外掛，language server 需另外安裝

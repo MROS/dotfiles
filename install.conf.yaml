@@ -4,15 +4,10 @@
     ~/.vimrc:
       path: vimrc
       relink: true
-    ~/.config/nvim/init.vim:
-      path: vimrc
-      create: true
+    ~/.config/nvim:
+      path: nvim
       relink: true
     ~/.vim/autoload/plug.vim:
-      path: plug.vim
-      create: true
-      relink: true
-    ~/.local/share/nvim/site/autoload/plug.vim:
       path: plug.vim
       create: true
       relink: true

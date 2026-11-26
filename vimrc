@@ -32,6 +32,10 @@ set shiftwidth=4 " 1 tab == 4 空白
 set expandtab
 set tabstop=4
 
+" 當檔案被外部程序修改時，自動獲取最新狀態
+set autoread
+call timer_start(1000, {tid -> execute('silent! checktime')}, {'repeat': -1})
+
 set updatetime=100
 
 filetype plugin indent on

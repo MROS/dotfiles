@@ -9,3 +9,8 @@
 [core]
 	editor = vim
 	quotePath = false
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	line-numbers = true
