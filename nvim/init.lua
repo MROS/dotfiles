@@ -133,6 +133,7 @@ local function tree_pick_win()
   return new_win
 end
 require('nvim-tree').setup({
+  update_focused_file = { enable = true },
   actions = { open_file = { window_picker = { picker = tree_pick_win } } },
 })
 map('n', '<F5>', '<Cmd>NvimTreeFindFileToggle<CR>')
